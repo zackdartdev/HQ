@@ -1,22 +1,22 @@
-# Marvel HQ · catálogo em Flutter
+# Marvel HQ · Flutter catalog
 
-Projeto legado em Dart e Flutter com catálogo, detalhes e carrinho. O [pubspec](marvel_hq-master/pubspec.yaml) exige Dart a partir de 2.7 e abaixo de 3.0. Escolha uma versão do Flutter com SDK compatível.
+A legacy Dart and Flutter catalog with comic details and a cart. The [manifest](marvel_hq-master/pubspec.yaml) requires Dart 2.7 or later, below 3.0. Choose a compatible Flutter SDK.
 
-## No terminal
+## Terminal
 
-Na raiz do repositório, execute os comandos abaixo.
+Run these commands from the repository root.
 
 ```sh
 cd marvel_hq-master
 flutter --version
 flutter pub get
 flutter analyze
-# Com dispositivo configurado e serviços disponíveis
+# With a configured device and the required services available
 flutter run
 ```
 
-## Notas de desenvolvimento
+## Development notes
 
-Acompanhe um item de `lib/services/api.dart` até `lib/model/comic.dart`, depois passe por `lib/controller/comicsController.dart` e `lib/view/details.dart`. Se o título aparecer na lista mas faltar no detalhe, confira o objeto recebido pela tela antes de repetir a chamada HTTP.
+Trace an item from `lib/services/api.dart` into `lib/model/comic.dart`, then through `lib/controller/comicsController.dart` to `lib/view/details.dart`. If a title disappears on the details screen, inspect the object passed to that screen before repeating the HTTP request.
 
-As versões de Firebase e HTTP são antigas. Verifique a disponibilidade dos serviços e use credenciais próprias de desenvolvimento. Não inclua chaves em commits.
+The Firebase and HTTP dependencies are old. Check service availability and supply your own development credentials. Keep secrets out of commits.
